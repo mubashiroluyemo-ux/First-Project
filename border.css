@@ -1,0 +1,44 @@
+.dotted{
+    border-style: dotted;
+    border-width: 11px;
+    border-color: rgba(255, 0, 0, 0.1);
+}
+.dashed{
+    border-style: dashed;
+    border-width: 2rem;
+    border-color: #ff00ff;
+}
+.solid{
+    border-style: solid;
+    border-width: thin;
+    border-color: #00ff00;
+}
+.double{
+    border-style: double;
+    border-width: medium;
+    border-color: #ff0000;
+}
+.grooge{
+    border-style: groove;
+    border-width: thick;
+
+
+}
+.ridge{
+    border-style: ridge;
+
+}
+.inset{
+    border-style:inset;
+}
+.outset{
+    border-style: outset solid double dotted;
+    color: #ff0000;
+}
+.none{
+    border-style: none;
+}
+.hidden{
+    border: 2px dotted #ffff00;
+
+}

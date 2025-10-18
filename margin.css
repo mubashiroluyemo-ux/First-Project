@@ -1,0 +1,33 @@
+div{
+    border: 2px solid #000000;
+    width: 50%;
+}
+.a{
+    margin: 50px;
+    padding: 100px;
+}
+.b{
+    margin: 100px 150px;
+    padding: 50px 100px;
+}
+.c{
+    margin: 200px 250px 300px;
+    padding: 100px 200px 300px;
+}
+.d{
+    margin-top: 200px ;
+    margin-right: 250px;
+    margin-bottom: 300px;
+    margin-left: 350px;
+    padding-top: 200px;
+    padding-right: 250px;
+    padding-bottom: 300px;
+    padding-top:350px ;
+}
+.e{
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: #000000;
+}

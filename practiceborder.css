@@ -1,0 +1,11 @@
+.dotted{
+    border-style: dotted;
+    border-color: rgba(255, 0, 255, 0.4) ;
+    border-width: 3px;
+}
+.outset{
+    border-style: outset double solid groove;
+}
+.groove{
+    border-style: groove;
+}
